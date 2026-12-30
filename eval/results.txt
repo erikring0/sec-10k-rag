@@ -1,0 +1,96 @@
+43 questions, 39 scored. Hit = a right chunk in the top 5 of its list.
+
+                                    bge-small-en-v1.5   bge-base-en-v1.5
+Size on disk, MB                                  133                438
+Numbers per chunk                                 384                768
+Longest chunk, tokens                             451                451
+Model limit, tokens                               512                512
+Embed all chunks, seconds                          75                201
+One app search, milliseconds                       59                126
+
+APP SEARCH, 5 tables plus 5 text (decides)
+                                         hit rate               MRR
+                                n   small    base     small    base
+Overall, per question          39   0.906   0.932     0.791   0.771
+AAPL                           16   0.875   0.812     0.716   0.646
+MSFT                           15   0.800   0.933     0.733   0.739
+NVDA                           14   0.929   0.929     0.810   0.833
+Answer in text                 22   0.864   0.909     0.795   0.723
+Answer in table                20   0.850   0.850     0.689   0.708
+Answer in either                3   1.000   1.000     0.833   1.000
+Comparison                     10   0.600   0.600     0.475   0.500
+No company named                5   0.800   0.800     0.700   0.517
+Base minus small, hit rate: +0.026, 95% range +0.000 to +0.077 (could be luck)
+Base minus small, MRR: -0.020, 95% range -0.112 to +0.071 (could be luck)
+Comparisons with every company found, bge-small-en-v1.5: 1 of 4
+Comparisons with every company found, bge-base-en-v1.5: 1 of 4
+
+PLAIN TOP 5
+                                         hit rate               MRR
+                                n   small    base     small    base
+Overall, per question          39   0.880   0.906     0.728   0.700
+AAPL                           16   0.875   0.812     0.600   0.578
+MSFT                           15   0.733   0.933     0.689   0.658
+NVDA                           14   0.929   0.857     0.782   0.774
+Answer in text                 22   0.818   0.909     0.729   0.676
+Answer in table                20   0.850   0.800     0.657   0.629
+Answer in either                3   1.000   1.000     0.567   0.833
+Comparison                     10   0.600   0.600     0.390   0.433
+No company named                5   0.800   0.800     0.667   0.407
+Base minus small, hit rate: +0.026, 95% range -0.051 to +0.103 (could be luck)
+Base minus small, MRR: -0.028, 95% range -0.124 to +0.070 (could be luck)
+Comparisons with every company found, bge-small-en-v1.5: 1 of 4
+Comparisons with every company found, bge-base-en-v1.5: 1 of 4
+
+Rows below Overall count each company in a comparison separately.
+
+DIFFERENT RANKS OR A MISS, app search (rank of the first right chunk)
+   3 AAPL  small   1  base   2                      How many people work at Apple?
+   9 AAPL  small   5  base   1                      How much operating income did Apple's Europe region earn in fiscal 2026?
+  10 AAPL  small   1  base   3                      How much does Apple have to pay on its leases in 2028?
+  11 MSFT  small   7  base   2  ONLY BASE FOUND IT  How much money has Microsoft promised to OpenAI, and how much has it paid so far?
+  12 MSFT  small   2  base   1                      How much extra tax does the IRS say Microsoft owes?
+  19 MSFT  small   1  base   2                      How much did Microsoft declare in dividends per share for all of fiscal 2026?
+  21 NVDA  small   1  base   3                      What did NVIDIA get from its deal with Groq, and how much is it paying in total?
+  30 NVDA  small   2  base   1                      How much of NVIDIA's debt was due within a year at the end of fiscal 2026?
+  31 AAPL  small   1  base   2                      Which company has the most employees: Apple, Microsoft or NVIDIA?
+  31 NVDA  small  51  base  44  BOTH MISSED         Which company has the most employees: Apple, Microsoft or NVIDIA?
+  32 NVDA  small   2  base   1                      Did Apple or NVIDIA spend more buying back its own stock in fiscal 2026?
+  33 AAPL  small   4  base  10  ONLY SMALL FOUND IT Which company had the highest net income in fiscal 2026: Apple, Microsoft or NVIDIA?
+  33 MSFT  small   6  base   2  ONLY BASE FOUND IT  Which company had the highest net income in fiscal 2026: Apple, Microsoft or NVIDIA?
+  34 MSFT  small  32  base  20  BOTH MISSED         Who spent more on property and equipment in fiscal 2026, Microsoft or Apple?
+  34 AAPL  small  26  base  20  BOTH MISSED         Who spent more on property and equipment in fiscal 2026, Microsoft or Apple?
+  35 AAPL  small  44  base  85  BOTH MISSED         What operating system does Vision Pro run on?
+  37 MSFT  small   2  base   4                      Why did XBOX hardware revenue fall in fiscal 2026?
+  38 MSFT  small   1  base   3                      Who does LinkedIn compete with?
+
+DIFFERENT RANKS OR A MISS, plain search (rank of the first right chunk)
+   3 AAPL  small   1  base   2                      How many people work at Apple?
+   5 AAPL  small   5  base   2                      What is Apple's quarterly dividend per share now, and what was it before the last increase?
+   9 AAPL  small   5  base   1                      How much operating income did Apple's Europe region earn in fiscal 2026?
+  10 AAPL  small   2  base   4                      How much does Apple have to pay on its leases in 2028?
+  11 MSFT  small   8  base   2  ONLY BASE FOUND IT  How much money has Microsoft promised to OpenAI, and how much has it paid so far?
+  12 MSFT  small  18  base   2  ONLY BASE FOUND IT  How much extra tax does the IRS say Microsoft owes?
+  17 MSFT  small   1  base   2                      How much revenue did Microsoft get from search advertising in fiscal 2026?
+  19 MSFT  small   1  base   2                      How much did Microsoft declare in dividends per share for all of fiscal 2026?
+  21 NVDA  small   1  base   3                      What did NVIDIA get from its deal with Groq, and how much is it paying in total?
+  26 NVDA  small   4  base   6  ONLY SMALL FOUND IT How much money did NVIDIA's gaming business bring in during fiscal 2026?
+  30 NVDA  small   2  base   1                      How much of NVIDIA's debt was due within a year at the end of fiscal 2026?
+  31 AAPL  small   1  base   2                      Which company has the most employees: Apple, Microsoft or NVIDIA?
+  31 NVDA  small  71  base  70  BOTH MISSED         Which company has the most employees: Apple, Microsoft or NVIDIA?
+  32 AAPL  small   2  base   1                      Did Apple or NVIDIA spend more buying back its own stock in fiscal 2026?
+  32 NVDA  small   5  base   2                      Did Apple or NVIDIA spend more buying back its own stock in fiscal 2026?
+  33 AAPL  small   5  base  11  ONLY SMALL FOUND IT Which company had the highest net income in fiscal 2026: Apple, Microsoft or NVIDIA?
+  33 MSFT  small  10  base   3  ONLY BASE FOUND IT  Which company had the highest net income in fiscal 2026: Apple, Microsoft or NVIDIA?
+  34 MSFT  small  42  base  30  BOTH MISSED         Who spent more on property and equipment in fiscal 2026, Microsoft or Apple?
+  34 AAPL  small  34  base  27  BOTH MISSED         Who spent more on property and equipment in fiscal 2026, Microsoft or Apple?
+  35 AAPL  small  48  base 111  BOTH MISSED         What operating system does Vision Pro run on?
+  36 AAPL  small   1  base   2                      What were Mac sales in fiscal 2026?
+  37 MSFT  small   3  base   5                      Why did XBOX hardware revenue fall in fiscal 2026?
+  38 MSFT  small   1  base   3                      Who does LinkedIn compete with?
+
+NOT IN THE FILINGS, not scored (best similarity score found)
+  small 0.626  base 0.585  How many people subscribe to XBOX Game Pass?
+  small 0.691  base 0.655  How much was Microsoft CEO Satya Nadella paid in fiscal 2026?
+  small 0.733  base 0.686  What was AMD's revenue last year?
+  small 0.797  base 0.747  How much revenue does NVIDIA expect in fiscal 2028?
