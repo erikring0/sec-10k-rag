@@ -1,0 +1,16 @@
+# Secrets and local notes
+.env
+.env.*
+!.env.example
+PROGRESS.md
+
+# Downloaded or built locally
+data/
+models/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
