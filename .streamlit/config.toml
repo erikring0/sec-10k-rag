@@ -1,0 +1,16 @@
+[client]
+toolbarMode = "minimal"
+
+[server]
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1f5fa8"
+
+# Also turns off a pop-up that Streamlit shows on machines with a coding agent installed.
+[logger]
+hideWelcomeMessage = true
